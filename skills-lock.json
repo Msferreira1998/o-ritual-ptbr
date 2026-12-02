@@ -1,60 +1,84 @@
 {
-  "version": 1,
   "skills": {
     "specsfy-01-inbox": {
+      "computedHash": "175a5ee60a56b3f702b0e58760ef583c83a469fadac8e548452bd33ad18d5afa",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "fb8928134276d56e34176078c4ef447cb14e0ad03f67066afd6d1084b582d8f8"
+      "sourceType": "local"
     },
     "specsfy-02-backlog": {
+      "computedHash": "dd8fb467b89f7f72b3f5c43c1631d32b62c8d0648e53506faae14a10f3b4d5da",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "88495bde8d0de1bdbc6f3c0fd19b7514eb2fd814bba136880b01c614fae0b160"
+      "sourceType": "local"
     },
     "specsfy-03-specify": {
+      "computedHash": "9dc2a5d3b21c7cdea42571f32d3154f5998a19488787b24b56818302d7bff499",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "28ec5077af473c5615141a5ef59bdfa830d35117e7902c9aff18ca28657b97c2"
+      "sourceType": "local"
     },
     "specsfy-04-validate": {
+      "computedHash": "15c7691f5af0e1385304ad35183cd2a67511082bb666724bc719a09134299819",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "3135a51fcb20b9e161eb9e5e45feb07f63231b69f156f6f69c382548cdfa4225"
+      "sourceType": "local"
     },
     "specsfy-05-tasks": {
+      "computedHash": "039b045f7775d6d8452f1a87f2f5bc72f8c5187f5a60ea40609311a959d5a93d",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "774304a968d03c36e45caef7b8116ab3a713dc7e7ddd316b5de0b3d4e61adc3e"
+      "sourceType": "local"
     },
     "specsfy-06-implement": {
+      "computedHash": "80a001503c68623845b2413fb36ea4343d7b9b99ef1f174bfc79d9da1ff4103d",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "4b1b00a833af29d1e22694c8507efe250504e5fbdd3c4ab1819887f74ddfb373"
+      "sourceType": "local"
     },
     "specsfy-documentator": {
+      "computedHash": "8eff18c45cebffd4579c1774d279944adb5354e923f72c5b02dc9a75ed5fb89e",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "b32e2687baae7edc1929c4d8bab00e245a4050e66cd69ea9aae2725990e2db6b"
+      "sourceType": "local"
     },
     "specsfy-interviewer": {
+      "computedHash": "4fd36d6b577afaa307f8f315753c8817b8ade95ba04bb9052ab15dcfe0d668ac",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "7b909e2bce889e88c0fd5225717f393615632ba0bfa32a85dd044c150da3eab6"
+      "sourceType": "local"
     },
     "specsfy-milestones": {
+      "computedHash": "e2070db29546239180fe7c0b352710a606c84cecccef4b174d7a5b16c00b972a",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "a2bde8533daad29e2d6bcfc17f7b36b8c2f17b178683b307a59e2fec9bedc957"
+      "sourceType": "local"
     },
     "specsfy-setup": {
+      "computedHash": "6e25f32a45663b16cd0c559f7f8fdf9b764103fe11b956c38a71cebe6ef36654",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "e7838b58773f7ef28c338801050c2568b4497be7164833b9446fd528c3417634"
+      "sourceType": "local"
+    },
+    "specsfy-specialist-architecture": {
+      "commit": "b99f4878c23f0b45d070c62e9aa12bb3f79c3fa4",
+      "computedHash": "f1ec6922d31d1405cd40950c14cacbe23a4da378fc0a6fbb701f575d35726d16",
+      "installMode": "copy",
+      "skillPath": "example/.agents/skills/specsfy-specialist-architecture/SKILL.md",
+      "source": "promovaweb/specsfy",
+      "sourceType": "github"
+    },
+    "specsfy-specialist-modeling": {
+      "commit": "b99f4878c23f0b45d070c62e9aa12bb3f79c3fa4",
+      "computedHash": "60f9bdf03647e120c8c0df3094d9d68bebda59c206ddc8f600bb994f78501e6b",
+      "installMode": "copy",
+      "skillPath": "example/.agents/skills/specsfy-specialist-modeling/SKILL.md",
+      "source": "promovaweb/specsfy",
+      "sourceType": "github"
+    },
+    "specsfy-specialist-ui-components": {
+      "commit": "b99f4878c23f0b45d070c62e9aa12bb3f79c3fa4",
+      "computedHash": "d6f63095fb8d8e341e309634857e5a4e4c15832b7caec259b77af43b7b65eb0c",
+      "installMode": "copy",
+      "skillPath": "example/.agents/skills/specsfy-specialist-ui-components/SKILL.md",
+      "source": "promovaweb/specsfy",
+      "sourceType": "github"
     },
     "specsfy-update-spec": {
+      "computedHash": "c3ce41981e4b92a10954fd3a894e73087b2b8c60c53e354c5e66204d8c041f25",
       "source": "../../../AppData/Local/Temp/specsfy-install-jpesp0/checkout/skills",
-      "sourceType": "local",
-      "computedHash": "306906485c2b3e60bf81efc4abd7a80b58e2172505b3a032b894ca188e18849e"
+      "sourceType": "local"
     }
-  }
+  },
+  "version": 2
 }
