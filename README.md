@@ -4,6 +4,11 @@ Mod de dublagem em português do Brasil para **Deadlock**, feito com auxílio de
 
 > 🚧 Em desenvolvimento.
 
+> **Aviso:** as vozes em PT-BR deste mod são **geradas por inteligência
+> artificial** a partir das vozes originais do jogo. Elas não são gravações
+> dos dubladores. Os dubladores originais de cada herói serão creditados
+> neste repositório.
+
 ## Licença
 
 O código, o glossário e as traduções escritas para este projeto estão sob a [licença MIT](LICENSE).

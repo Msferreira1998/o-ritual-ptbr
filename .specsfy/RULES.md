@@ -23,4 +23,4 @@ Confirme os manifests e as fronteiras principais antes de completar o modelo gen
 
 ## Licenças
 
-- Uso não comercial: os motores de voz adotados (XTTS-v2, Coqui Public Model License; F5-TTS, pesos CC-BY-NC) só permitem uso não comercial. O mod e qualquer áudio gerado não podem ser vendidos nem monetizados diretamente (sem venda, conteúdo pago ou acesso condicionado a doação). Confirmado pela pessoa responsável em 2026-12-02.
+- Identificação de IA: as vozes do mod são geradas por IA (VoxCPM2, Apache-2.0, cujos termos pedem que o conteúdo gerado seja identificado como IA e proíbem personificação, fraude e desinformação). O mod informa de forma visível, no README e na página de distribuição, que as vozes PT-BR são geradas por IA a partir das vozes originais, junto com os créditos dos dubladores. Substitui a regra de uso não comercial de 2026-12-02, que existia pelas licenças do XTTS-v2 e do F5-TTS, reprovados na prova de conceito. Confirmado pela pessoa responsável em 2026-12-03.
